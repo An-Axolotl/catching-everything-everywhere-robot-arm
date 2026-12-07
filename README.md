@@ -15,8 +15,8 @@ the policy runner, the robot model and the ROS nodes for the arm, hand and camer
 </p>
 
 <p align="center">
-  <img src="media/sim_catch_all.gif" width="840" alt="Many parallel Isaac Gym environments, each robot catching a thrown object">
-  <br><sub><b>Simulation:</b> every robot in the Isaac Gym training run catching its own thrown object (<a href="media/sim_catch_all.mp4">mp4</a>)</sub>
+  <img src="media/sim_catch_objects.gif" width="840" alt="Parallel Isaac Gym environments, each robot catching thrown everyday objects: pans, mugs, pears and more">
+  <br><sub><b>Simulation:</b> parallel Isaac Gym environments catching thrown everyday objects: pans, mugs, pears and more (<a href="media/sim_catch_objects.mp4">mp4</a>)</sub>
 </p>
 
 ## Catching setup
