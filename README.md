@@ -9,13 +9,15 @@ Intel RealSense depth camera to track the incoming object.
 This is the minimal release for **running a trained policy on the real robot**: the catching task (`Overhand`),
 the policy runner, the robot model and the ROS nodes for the arm, hand and camera.
 
-<p align="center"><b>Simulation:</b> the policy catching different thrown objects across parallel Isaac Gym environments<br>
-<img src="media/sim_catch.gif" width="840"><br>
-<a href="media/sim_catch.mp4">media/sim_catch.mp4</a></p>
+<p align="center">
+  <img src="media/real_catch.gif" height="440" alt="xArm6 + LEAP hand catching a thrown die">
+  <br><sub><b>Real robot:</b> xArm6 + LEAP Hand catching a thrown die (<a href="media/real_catch.mp4">mp4</a>)</sub>
+</p>
 
-<p align="center"><b>Real robot:</b> xArm6 + LEAP hand catching a thrown plush<br>
-<img src="media/real_catch.gif" height="420"><br>
-<a href="media/real_catch.mp4">media/real_catch.mp4</a></p>
+<p align="center">
+  <img src="media/sim_catch_all.gif" width="840" alt="Many parallel Isaac Gym environments, each robot catching a thrown object">
+  <br><sub><b>Simulation:</b> every robot in the Isaac Gym training run catching its own thrown object (<a href="media/sim_catch_all.mp4">mp4</a>)</sub>
+</p>
 
 ## Catching setup
 
